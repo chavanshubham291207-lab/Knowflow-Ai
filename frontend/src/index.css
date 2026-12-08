@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+:root[data-theme='light'] {
+  --kf-background: 248 250 252;
+  --kf-on-background: 15 23 42;
+  --kf-surface: 255 255 255;
+  --kf-surface-dim: 241 245 249;
+  --kf-surface-container-low: 255 255 255;
+  --kf-surface-container: 255 255 255;
+  --kf-surface-container-high: 241 245 249;
+  --kf-on-surface: 15 23 42;
+  --kf-on-surface-variant: 71 85 105;
+  --kf-outline: 100 116 139;
+  --kf-outline-variant: 226 232 240;
+  --kf-primary: 37 99 235;
+  --kf-primary-container: 37 99 235;
+  --kf-on-primary-container: 255 255 255;
+  --kf-secondary: 124 58 237;
+  --kf-secondary-container: 237 233 254;
+  --kf-on-secondary-container: 91 33 182;
+}
+
+:root[data-theme='dark'],
+html.dark {
+  --kf-background: 11 15 25;
+  --kf-on-background: 223 226 241;
+  --kf-surface: 15 19 29;
+  --kf-surface-dim: 10 14 24;
+  --kf-surface-container-low: 20 24 36;
+  --kf-surface-container: 24 29 42;
+  --kf-surface-container-high: 32 38 54;
+  --kf-on-surface: 230 233 244;
+  --kf-on-surface-variant: 168 171 185;
+  --kf-outline: 121 125 134;
+  --kf-outline-variant: 40 46 62;
+  --kf-primary: 77 142 255;
+  --kf-primary-container: 0 67 149;
+  --kf-on-primary-container: 216 226 255;
+  --kf-secondary: 184 155 255;
+  --kf-secondary-container: 60 0 145;
+  --kf-on-secondary-container: 233 221 255;
+}
+
+html,
+body {
+  background-color: rgb(var(--kf-background));
+  color: rgb(var(--kf-on-background));
+}
